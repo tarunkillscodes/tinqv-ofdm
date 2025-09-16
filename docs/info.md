@@ -13,7 +13,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 # OFDM Offloader 
 
-Author: Tarun Vignesh G and Shreya Ranjitha M
+Author: Tarun Vignesh G 
 
 Peripheral index: nn
 
